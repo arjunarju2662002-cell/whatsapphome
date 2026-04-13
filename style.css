@@ -1,0 +1,299 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+.heading{
+    position: sticky;
+    top: 0;
+}
+.top-bar{
+    padding-left: 25px;
+    width: 100%;
+    height: 50px;
+    background-color: white;
+}
+.navbar {
+
+    background-color: #0b3321;
+    padding: 18px 0;
+}
+.nav-content {
+    max-width: 1350px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+}
+.logo-size{
+    width: 30px;
+    font-size: 35px;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    margin-right: 60px;
+    cursor: pointer;
+}
+.menu {
+    display: flex;
+    margin-right: 45px;
+    gap: 100px;
+    cursor: pointer;
+    color: white;
+}
+.Products:hover{
+    color: white;
+    opacity: 0.8;
+}
+.Resources:hover{
+    color: white;
+    opacity: 0.8;
+}
+.Developers:hover{
+    color: white;
+    opacity: 0.8;
+}
+.Partners:hover{
+    color: white;
+    opacity: 0.8;
+}
+.actions {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.search {
+    width: 45px;
+    height: 45px;
+    background: #25d366;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    cursor: pointer;
+}
+.search:hover{
+    background-color: #25d366;
+    opacity: 0.8;
+}
+.btn {
+    padding: 25px 45px;
+    border-radius: 50px;
+    border: none;
+    font-size: 15px;
+    cursor: pointer;
+}
+.green {
+    background: #25d366;
+}
+.light {
+    background: white;
+}
+
+
+.btn:hover {
+    opacity: 0.8;
+}
+.hero {
+    background-color: #0b3321;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 100px;
+}
+
+.hero-text {
+    width: 570px;
+}
+
+.hero-text h1 {
+    font-size: 56px;
+    color: #25d366;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+}
+
+.hero-btn {
+    padding: 14px 30px;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+}
+.hero-green {
+    background-color: #25d366;
+}
+
+
+.hero-white {
+    background-color: white;
+}
+
+.hero-btn:hover{
+    opacity: 0.8;
+}
+
+
+.hero-image img {
+    width: 550px;
+}
+.info {
+    background: #f5f5f5;
+    text-align: center;
+    padding: 80px 20px;
+}
+.small-text {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 20px;
+}
+.info h2 {
+    font-size: 48px;
+    max-width: 1200px;
+    margin: auto;
+    color: black;
+}
+
+
+.underline {
+    border-bottom: 4px solid #25d366;
+    padding-bottom: 2px;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+}
+
+
+.cards {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    padding: 80px 50px;
+}
+.card {
+    background: #ffffff;
+    padding: 88px 66px;
+    border-radius: 20px;
+    width: 400px;
+    height: 230px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.icon {
+    width: 80px;
+}
+.card h2 {
+    margin-bottom: 15px;
+}
+.card p {
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.link {
+    display: flex;
+    align-items: center;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+}
+.arrow-icon{
+    width: 40px;
+}
+
+.footer {
+  background-color: #0b3321;
+  color: #ffffff;
+  padding: 60px 80px 40px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+.whatsapp-logo{
+    display: flex;
+    font-weight: 700;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    font-size: 18px;
+}
+
+.footer-wlogo{
+    font-size: 40px;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 80px;
+}
+.social-icons {
+  display: flex;
+  gap: 12px;
+  margin-top: 30px;
+  cursor: pointer;
+}
+
+.icon-circle {
+  width: 32px;
+  height: 32px;
+  border: 1px solid rgba(255,255,255,0.6);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 14px;
+}
+
+.footer-columns {
+  display: flex;
+  gap: 100px;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.column h3 {
+  font-size: 16px;
+  color: rgba(255,255,255,0.7);
+  margin-bottom: 10px;
+}
+
+.column a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1.5px solid white;
+    padding-top: 80px;
+    font-size: 14px;
+    height: 50px;
+}
+
+.language-picker{
+    cursor: pointer;
+}
